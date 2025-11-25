@@ -75,7 +75,6 @@ int main()
                 printf("Enter your Birth Date (DD-MM-YYYY): ");
                 scanf("%s", birth_date);
 
-                // Manually Accepted List (Pakistan)
                 int ok = 0;
 
                 if(strcmp(cnic, "3520223456789") == 0 && strcmp(name, "Faizan Akber") == 0 && strcmp(birth_date, "18-12-2006") == 0) ok = 1;
@@ -98,7 +97,6 @@ int main()
                     continue;
                 }
 
-                // Check if voter already exists
                 if (check_voter(cnic))
                 {
                     not_again();
@@ -131,9 +129,9 @@ int check_voter(char cnic[])
     for (int i = 0; i < voter_count; i++)
     {
         if (strcmp(voters[i].cnic, cnic) == 0)
-            return 1; // already voted
+            return 1; 
     }
-    return 0; // not found
+    return 0;
 }
 
 //====================================================
